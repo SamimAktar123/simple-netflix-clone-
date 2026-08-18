@@ -1,0 +1,262 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+
+
+
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+
+body{
+
+
+       background-color: black;
+}
+.main{
+
+    background-image: url("assets/images/header-image.png");
+    height:90vh;
+    background-position: center center;
+    background-size: max(1200px,100vw);
+    position: relative;
+    background-repeat: no-repeat;
+    
+    background-color: black; 
+}
+
+.main.box{
+    height: 70vh;
+   width: 100%;
+   opacity: 0.999;
+   background-color: black;
+   position:absolute;
+   top:0;
+}
+
+nav{
+    max-width: 130vh;
+    height: 100px;
+    margin: auto;
+    display: flex;
+   justify-content:space-between;
+    align-items: center;
+    
+  
+}
+nav img{
+    color: red;
+    width: 140px;
+    position:relative;
+    z-index:1;
+ 
+
+    
+}
+nav button{
+    position:relative;
+    z-index:10;
+}
+.hero{height: cal( 100%-91px);
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+color: white;
+gap: 10px;
+font-family: "Martel Sans", sans-serif;
+padding:0 23px;
+
+}
+  
+.hero> :first-child{
+    font-weight: bolder;
+   font-size: 50px;
+ text-align: center;
+}
+.hero> :nth-child(2){
+    font-weight: 400;
+   font-size: 30px;
+   text-align: center;
+}
+  
+.hero> :nth-child(3){
+    font-weight: 400;
+   font-size: 20px;
+   text-align: center;
+}
+.line{
+    height:6px;
+    background-color: rgb(60, 59, 59);
+}
+.btn{
+
+    padding:4px 9px;
+    font-weight: 400;
+    background-color: rgba(231, 225, 225, 0);
+    color: white;
+   border: 1px soid white;
+   border-radius: 4px;
+   cursor: pointer;
+}
+.btn-red{
+     background-color: red;
+color:white;
+font-weight: 400;
+padding:8px 20px;
+font-size:16px;
+border-radius: 7px;
+}
+
+.btn.red-sm{
+background-color: red;
+color:white;
+}
+.hero-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:12px;
+
+
+}
+.main input{
+    padding:8px 24px;
+    font-size:14px; 
+    background-color: rgba(23,23,23,0.5);
+    border: 1px solid rgba(246,238,238,0.7);
+    color: white;
+}
+
+
+.first{
+    display:flex;
+    justify-content: center;
+    max-width:70vh;
+    margin: auto;
+    color: white;
+    align-items: center;
+   
+}
+
+
+.setImg Img {
+    width: 80vh;
+    padding-left: 200px;
+    z-index: 10;
+}
+section.first> div{
+    display:flex;
+    flex-direction: column;
+
+}
+section.first > div :first-child{
+    font-size: 48px;
+    font-weight: bolder;
+   
+}
+
+section.first > div :nth-child(2){
+    font-size: 24px;
+    color: white;
+}
+
+.setImg2{
+    padding-right: 200px;
+    width: 70vh;
+}
+
+.setImg3{
+    padding-right:200px;
+    width: 70vh;
+}
+.hi{
+    font-size: 20px;
+    font-weight: 20px;
+}
+
+ .faq h2{
+     text-align: center;
+     font-size: 24px;
+ }
+.faq{
+    background-color: black;
+    color: white;
+    padding:54px;
+}
+
+.feqbox:hover{
+    background-color: #646262;
+    text-transform: uppercase;
+     text-shadow: #020202;
+     color: yellow;
+     text-decoration: underline;
+     
+}
+
+.feqbox svg{
+    filter: invert(1);
+}
+.feqbox  {
+    display:flex;
+    background-color:#2d2d2d;
+  padding:12px;
+  max-width: 130vh;
+  margin: 24px auto;
+  justify-content: space-between;
+  cursor: pointer;
+  transition:all 1s ease-out;
+  
+
+}
+footer{
+    color: white;
+    
+    margin:  auto;
+    padding:34px;
+}
+footer .question{
+    padding : 44px 0;
+}
+
+.footer{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+    
+
+}
+.footer a{
+    font-size: 14px;
+    color: white;
+}
+
+.foter-item{
+
+    display: flex;
+    flex-direction: column;
+    gap:133px;
+}
+
+.samim{
+    display: flex;
+    flex-direction: column;
+    position:relative;
+    height: 40px;
+    width: 40px;
+    padding:20px;
+     background-color: rgba(246,238,238,0.7);
+     align-items: center;
+     justify-content: space-evenly;
+    
+}
